@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AnalisisDeResultado13010702.StackLayout"
+             Title="StackLayout">
+    <AbsoluteLayout>
+
+        <Button Text="Click Me!"
+                AbsoluteLayout.LayoutBounds=".5,.1,.6,.1"
+                AbsoluteLayout.LayoutFlags="All"/>
+
+        <Button Text=".NET MAUI"
+                AbsoluteLayout.LayoutBounds=".5,.3,.6,.1"
+                AbsoluteLayout.LayoutFlags="All"/>
+
+        <Button Text="Aceptar"
+                AbsoluteLayout.LayoutBounds=".5,.5,.6,.1"
+                AbsoluteLayout.LayoutFlags="All"/>
+
+        <Label Text="Bienvenido"
+               FontAttributes="Bold"
+               FontSize="Large"
+               HorizontalTextAlignment="Center"
+               AbsoluteLayout.LayoutBounds=".5,.65,.6,.08"
+               AbsoluteLayout.LayoutFlags="All"/>
+
+        <Image Source="dotnet_bot.svg"
+               AbsoluteLayout.LayoutBounds=".5,.85,.4,.2"
+               AbsoluteLayout.LayoutFlags="All"/>
+
+    </AbsoluteLayout>
+</ContentPage>
